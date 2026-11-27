@@ -17,7 +17,7 @@ async def main():
     """Connect to the echo server and print its response."""
     response = await connect_and_send(
         "ws://localhost:8765",
-        "demo",
+        "Hello WebSocket",
     )
     print(response, end="")
 
