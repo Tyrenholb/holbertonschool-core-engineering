@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>WebSocket Echo</title>
+    <link rel="stylesheet" href="/style.css">
+  </head>
+  <body>
+    <main class="chat">
+      <h1>WebSocket Echo</h1>
+      <p id="status" class="status">Connecting...</p>
+
+      <div id="messages" class="messages" aria-live="polite"></div>
+
+      <form id="message-form" class="message-form">
+        <label for="message">Message</label>
+        <div class="composer">
+          <input id="message" name="message" type="text" autocomplete="off" required>
+          <button type="submit">Send</button>
+        </div>
+      </form>
+    </main>
+
+    <script src="/chat.js"></script>
+  </body>
+</html>
